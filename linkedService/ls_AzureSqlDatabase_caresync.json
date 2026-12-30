@@ -1,0 +1,23 @@
+{
+	"name": "ls_AzureSqlDatabase_caresync",
+	"properties": {
+		"annotations": [],
+		"type": "AzureSqlDatabase",
+		"typeProperties": {
+			"server": "caresyncserver2027.database.windows.net",
+			"database": "sqldbcaresync2027",
+			"encrypt": "mandatory",
+			"trustServerCertificate": false,
+			"authenticationType": "SQL",
+			"userName": "caresyncdbserverusername",
+			"password": {
+				"type": "AzureKeyVaultSecret",
+				"store": {
+					"referenceName": "ls_AzureKeyVault1_caresync",
+					"type": "LinkedServiceReference"
+				},
+				"secretName": "sqlserver-password"
+			}
+		}
+	}
+}
