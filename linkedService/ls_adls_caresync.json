@@ -1,0 +1,10 @@
+{
+	"name": "ls_adls_caresync",
+	"properties": {
+		"annotations": [],
+		"type": "AzureBlobFS",
+		"typeProperties": {
+			"url": "https://caresyncprojectnew2027.dfs.core.windows.net/"
+		}
+	}
+}
